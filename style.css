@@ -28,3 +28,9 @@ footer {
     color: yellow;
     font-family: 'Arial Black', sans-serif;
 }
+#post{
+    font-size: 100px;
+    color: yellow;
+    font-family: 'Arial Black', sans-serif;
+    background-color: #333;
+}
